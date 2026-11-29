@@ -37,6 +37,12 @@
     <section class="section">
       <div class="container contact-layout">
         <form class="contact-form" id="contact-form" action="/contact" method="post">
+          <div class="contact-form-trap" aria-hidden="true">
+            <label for="company-website">Company website</label>
+            <input type="text" id="company-website" name="companyWebsite" tabindex="-1" autocomplete="off">
+          </div>
+          <input type="hidden" name="formToken" value="CONTACT_FORM_TOKEN">
+
           <label for="name">Your name</label>
           <input type="text" id="name" name="name" required>
 
