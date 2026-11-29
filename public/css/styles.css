@@ -1,5 +1,25 @@
 /* Calico Media marketing site */
 
+@font-face {
+  font-family: 'Inter Local';
+  src: url('../fonts/inter-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter Local';
+  src: url('../fonts/inter-latin-700-normal.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body.home {
+  font-family: 'Inter Local', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
 :root {
   --ink: #1f1a17;
   --ink-soft: #5b524c;
@@ -406,7 +426,7 @@ img {
 
 .playbook-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
   gap: 28px;
 }
 
@@ -788,17 +808,9 @@ img {
     order: -1;
     width: 100%;
   }
-
-  .playbook-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 @media (max-width: 768px) {
-  .playbook-grid {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .site-header--home .nav-links {
     gap: 12px 16px;
   }
